@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.4">
+    <config>
+        <recursos>fotos</recursos>
+        <idioma>0</idioma>
+        <licencia></licencia>
+        <corfondo>F5F3AF</corfondo>
+        <cormensaxes>000000</cormensaxes>
+        <cortexto>000000</cortexto>
+        <titulo>Metales (Herramientas y fabricación)</titulo>
+        <autor>Melchor Hermosilla Checa</autor>
+        <informe>1</informe>
+        <botonson>1</botonson>
+        <maximizar>1</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="" modo="1" >CORRECTO</correcto>
+        <incorrecto son="" modo="1" >INCORRECTO</incorrecto>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>11</tipo>
+              <cabeceira>Nombres de herramientas para el trabajo con metales</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="Granete">01granete.jpg</cousa>
+              <cousa nome="Compás de puntas">01compas.jpg</cousa>
+              <cousa nome="Alicate de puntas planas">01alicates_punta_plana.jpg</cousa>
+              <cousa nome="Alicate universal">01alicate_universal.jpg</cousa>
+              <cousa nome="Alicate corte">01alicates_corte_.jpg</cousa>
+        </paxina>
+        <paxina id="2" >
+              <tipo>11</tipo>
+              <cabeceira>Nombres de herramientas para el trabajo con metales</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="Alicate punta redonda">01alicate_punta_redonda.jpg</cousa>
+              <cousa nome="Alicate punta curva">01alicate_curvo.jpg</cousa>
+              <cousa nome="Martillo">01martillo.jpg</cousa>
+              <cousa nome="Tenazas de apertura múltiple">01tenaza_apertura.jpg</cousa>
+              <cousa nome="Tornillo de banco">01tornillo.jpg</cousa>
+        </paxina>
+        <paxina id="3" >
+              <tipo>11</tipo>
+              <cabeceira>Nombres de herramientas para el trabajo con metales</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="Abrelatas">03abrelatas.jpg</cousa>
+              <cousa nome="Cizalla">03Cizalla.jpeg</cousa>
+              <cousa nome="Sierra de arco">03sierra_arco.jpg</cousa>
+              <cousa nome="Tijeras de chapa">03tijeras_chapas.jpg</cousa>
+              <cousa nome="Tijeras para hojalatero">03tijeras_hojalatero.jpg</cousa>
+        </paxina>
+        <paxina id="4" >
+              <tipo>11</tipo>
+              <cabeceira>Nombres de herramientas para el trabajo con metales</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="Destornillador de estrella">04destornillador_estrella.jpg</cousa>
+              <cousa nome="Destornillador plano">04destornillador_plano.jpg</cousa>
+              <cousa nome="Llave de estrella">04llave_estrella.jpg</cousa>
+              <cousa nome="Llave fija">04llave_fija.jpg</cousa>
+              <cousa nome="Llave combinada">04llave_combinada.jpg</cousa>
+        </paxina>
+        <paxina id="5" >
+              <tipo>11</tipo>
+              <cabeceira>Nombres de herramientas para el trabajo con metales</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="Llave de tubo">04llave_tubo.jpg</cousa>
+              <cousa nome="Llaves Allen">04llave-allen.jpg</cousa>
+              <cousa nome="Llave inglesa">04llave-inglesa.jpg</cousa>
+              <cousa nome="Mordaza grip">04mordaza-grip.jpg</cousa>
+              <cousa nome="Llave grifa">04llave_grifa.jpg</cousa>
+        </paxina>
+        <paxina id="6" >
+              <tipo>20</tipo>
+              <cabeceira>Herramientas para colocar tornillos</cabeceira>
+              <pe>Arrastra cada etiqueta a su posición</pe>
+              <imaxe>tornillos.jpg</imaxe>
+              <modo>3</modo>
+              <etiqueta posx="139" posy="3">Llave fija</etiqueta>
+              <etiqueta posx="44" posy="134">Llave de tubo</etiqueta>
+              <etiqueta posx="314" posy="55">Destornillador plano</etiqueta>
+              <etiqueta posx="318" posy="147">Destornillador de estrella</etiqueta>
+              <etiqueta posx="204" posy="265">Llave Allen</etiqueta>
+        </paxina>
+        <paxina id="7" >
+              <tipo>35</tipo>
+              <cabeceira>Remachado</cabeceira>
+              <pe>Ordena las imágenes</pe>
+              <forma>0</forma>
+              <completa>07remache1.jpg</completa>
+              <completa>07remache2.jpg</completa>
+              <completa>07remache3.jpg</completa>
+              <completa>07remache4.jpg</completa>
+              <completa>07remache5.jpg</completa>
+        </paxina>
+        <paxina id="8" >
+              <tipo>11</tipo>
+              <cabeceira>Sistemas de unión de metales</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="Soldadura">08_soldadura.jpg</cousa>
+              <cousa nome="Pegamento epoxy">08pegamento_epoxy.jpg</cousa>
+              <cousa nome="Pistola de pegamento termofusible">08pistola_termofusible.jpg</cousa>
+              <cousa nome="Remachado">08remachado.jpg</cousa>
+              <cousa nome="Atornillado">08tornillo.jpg</cousa>
+        </paxina>
+        <paxina id="9" >
+              <tipo>14</tipo>
+              <cabeceira>Fabricación por deformación 1</cabeceira>
+              <pe>Relaciona cada una de las técnica con el objeto fabricado.</pe>
+              <peza imaxe="09plegado.jpg" texto="Plegado" son="">09plegados.jpg</peza>
+              <peza imaxe="09embutidora.jpg" texto="Embutición" son="">09embutido.jpg</peza>
+              <peza imaxe="09forjando.jpg" texto="Forja" son="">09forja.jpg</peza>
+              <cfondo>84E1FD</cfondo>
+        </paxina>
+        <paxina id="10" >
+              <tipo>14</tipo>
+              <cabeceira>Fabricación por deformación 2</cabeceira>
+              <pe>Relaciona cada una de las técnica con el objeto fabricado.</pe>
+              <peza imaxe="10trefilado01.jpg" texto="Trefilado" son="">10trefilado02.jpg</peza>
+              <peza imaxe="10extrusion.jpg" texto="Extrusión" son="">10extrusion02.jpg</peza>
+              <peza imaxe="10laminado.jpg" texto="Laminado" son="">10laminado02.jpg</peza>
+              <cfondo>84E1FD</cfondo>
+        </paxina>
+        <paxina id="11" >
+              <tipo>18</tipo>
+              <cabeceira>Fabricación por deformación 3</cabeceira>
+              <pe>Arrastra las palabras para completar las frases</pe>
+              <modo>3</modo>
+              <completa ant="El plegado consiste en" post="chapas en máquinas especiales.">doblar</completa>
+              <completa ant="La embutición transforma una chapa en un cuerpo" post=".">hueco</completa>
+              <completa ant="La deformación de una pieza de metal caliente gracias a un golpeo se llama" post=".">forja</completa>
+              <completa ant="El trefilado se utiliza para obtener" post=".">alambres</completa>
+              <completa ant="La extrusión consiste en hacer pasar un tocho al rojo vivo por una" post=". Se obtienen perfiles, barras y tubos.">abertura</completa>
+              <completa ant="En el laminado hacemos pasar el metal entre dos cilindros o" post=". Con ello se pueden obtener chapas.">rodillos</completa>
+        </paxina>
+        <paxina id="12" >
+              <tipo>46</tipo>
+              <cabeceira>Fabricación por corte</cabeceira>
+              <pe>Une cada sistema de corte con el sistema que utiliza para hacerlo</pe>
+              <etiqueta texto="Gas combustible y chorro de oxígeno"  posy="2">Corte por chorro de agua</etiqueta>
+              <etiqueta texto="Utiliza chorro fino de agua"  posy="5">Serrado</etiqueta>
+              <etiqueta texto="Se usa el calor producido por corriente eléctrica"  posy="1">Oxicorte</etiqueta>
+              <etiqueta texto="Usa fuente de luz muy concentrada y potente"  posy="4">Corte con laser</etiqueta>
+              <etiqueta texto="Se usan sierras de cinta o disco"  posy="3">Corte por Arco</etiqueta>
+        </paxina>
+        <paxina id="13" >
+              <tipo>14</tipo>
+              <cabeceira>Fabricación por mecanizado</cabeceira>
+              <pe>Relaciona cada una de las técnica con el objeto fabricado.</pe>
+              <peza imaxe="12fresadora.jpg" texto="Fresado" son="">12fresadora02.jpg</peza>
+              <peza imaxe="12torno.JPG" texto="Torneado" son="">12torno02.JPG</peza>
+              <cfondo>84E1FD</cfondo>
+        </paxina>
+        <paxina id="14" >
+              <tipo>18</tipo>
+              <cabeceira>Definición de soldadura.</cabeceira>
+              <pe>Selecciona las palabras adecuadas</pe>
+              <modo>3</modo>
+              <completa ant="" post="consiste">Soldar</completa>
+              <completa ant="en" post="dos">unir</completa>
+              <completa ant="piezas" post="">mediante</completa>
+              <completa ant="" post="">calor</completa>
+        </paxina>
+        <paxina id="15" >
+              <tipo>44</tipo>
+              <cabeceira>Fabricación con soldadura.</cabeceira>
+              <pe>Relaciona cada una de las técnica con la fotografía.</pe>
+              <cousa nome="Soldadura de arco eléctrico.
+Se coloca un electrodo a la pinza de soldar y el otro tocando la pieza." son="">15soldadura_arco.jpg</cousa>
+              <cousa nome="Soldadura de resistencia eléctrica.
+La propia resistencia del material ha ce que se funda." son="">15soldadura_resistencia.JPG</cousa>
+              <cousa nome="Soldadura a la llama (con soplete).
+Se puede usar acetileno u otro combustible." son="">15soldadura_soplete.jpg</cousa>
+        </paxina>
+        <paxina id="16" >
+              <tipo>44</tipo>
+              <cabeceira>Impacto de la industria metalúrgica</cabeceira>
+              <pe>Relaciona las fotos con el impacto ambiental correspondiente.</pe>
+              <cousa nome="Emisión de gases procedentes de los hornos." son="">17emision_gases.jpg</cousa>
+              <cousa nome="Consumo de energía, especialmente en forma de electricidad." son="">17consumo_energia.png</cousa>
+              <cousa nome="Producción de escorias, lodos y vertidos, que pueden contener metales pesados, muy tóxicos para la flora y fauna." son="">17lodos.jpg</cousa>
+        </paxina>
+        <paxina id="17" >
+              <tipo>3</tipo>
+              <cabeceira>Impacto de las minas a cielo abierto</cabeceira>
+              <pe>Resuelve el puzzle</pe>
+              <imaxe>Mineria-a-cielo-abierto.jpg</imaxe>
+              <filas>3</filas>
+              <columnas>3</columnas>
+              <reixa>1</reixa>
+            <forma>1</forma>
+        </paxina>
+        <paxina id="18" >
+              <tipo>4</tipo>
+              <cabeceira>Sopa de letras</cabeceira>
+              <pe>Busca las palabras</pe>
+              <modo>2</modo>
+              <sopa enun="01alicate_universal.jpg">alicate</sopa>
+              <sopa enun="03Cizalla.jpeg">cizalla</sopa>
+              <sopa enun="07remache2.jpg">remache</sopa>
+              <sopa enun="08tornillo.jpg">tornillo</sopa>
+              <sopa enun="09forjando.jpg">forja</sopa>
+              <sopa enun="10laminado.jpg">laminado</sopa>
+              <sopa enun="01granete.jpg">granete</sopa>
+              <sopa enun="09embutidora.jpg">embutido</sopa>
+              <enunciado>1</enunciado>
+              <colorea>1</colorea>
+              <cadro>1</cadro>
+        </paxina>
+    </libro>
+</lim>
